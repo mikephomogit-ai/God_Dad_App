@@ -1,0 +1,6 @@
+{
+  "name": "The Good Dad App",
+  "description": "Legal counsel app for paternal matters in South Africa. For the present father and the father that wishes to be present.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
